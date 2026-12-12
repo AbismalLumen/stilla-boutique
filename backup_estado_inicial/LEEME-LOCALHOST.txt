@@ -1,0 +1,5 @@
+STILLA BOUTIQUE · Demo local
+1) Abre index.html con doble clic, o en una terminal dentro de esta carpeta: python3 -m http.server 8000  y entra a http://localhost:8000
+2) Las tipografías (Fraunces y Hanken Grotesk) se cargan de Google Fonts: necesitas internet; sin conexión usa tipografías del sistema.
+3) El número de WhatsApp y el enlace de Instagram están al inicio del script (WA e IG).
+4) Los precios, descripciones y tallas son de ejemplo.

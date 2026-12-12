@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Sitemap: se añadirá al conectar stillaboutique.com.ve (la demo usa rutas con #).

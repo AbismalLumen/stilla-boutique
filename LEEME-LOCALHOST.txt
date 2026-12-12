@@ -1,0 +1,4 @@
+STILLA BOUTIQUE · versión local
+1) Abre index.html con doble clic, o en esta carpeta: python3 -m http.server 8000  y entra a http://localhost:8000
+2) Las tipografías (Bodoni Moda y Hanken Grotesk, licencia SIL OFL) van incluidas en assets/fonts: no necesitas internet.
+3) Para actualizar el catálogo edita solo data.js. Más detalle en docs/INFORME_ENTREGA.md
